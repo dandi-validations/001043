@@ -1,0 +1,32 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.7/context.json
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: M'jahad, Salim (2024) Seidemann2PhotonEmbargo (Version draft) [Data set].
+  DANDI archive. https://dandiarchive.org/dandiset/001043/draft
+contributor:
+- affiliation: []
+  email: msm2243@columbia.edu
+  includeInCitation: true
+  name: M'jahad, Salim
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2024-05-31T22:25:38.358028+00:00'
+description: 2Photon Macaque Data
+id: DANDI:001043/draft
+identifier: DANDI:001043
+license:
+- spdx:CC0-1.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001043/versions/draft/assets/
+name: Seidemann2PhotonEmbargo
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.7
+url: https://dandiarchive.org/dandiset/001043/draft
+version: draft
